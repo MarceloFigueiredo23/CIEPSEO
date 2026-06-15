@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>CIEP Brasil — Proposta de Execução</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#3B0000;--red:#FF2A1A;--gold:#FFD48A;--text:#fff;--muted:rgba(255,255,255,.72);--glass:rgba(255,255,255,.09);--line:rgba(255,255,255,.14);--radius:20px;--card:#f5f5f5;--card-text:#1a1a1a;--card-muted:#555}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 75% 50% at 20% 0%,rgba(255,42,26,.45),transparent 55%),var(--bg);z-index:-1}
+header{position:sticky;top:0;z-index:50;background:rgba(59,0,0,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.brand{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+nav a{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:16px}
+nav a:hover{color:var(--gold)}
+.wrap{max-width:1100px;margin:0 auto;padding:48px 32px 60px}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+h1{font-size:clamp(32px,5vw,52px);font-weight:700;line-height:1;letter-spacing:-.03em;margin-bottom:14px}
+.lead{font-size:16px;color:var(--muted);max-width:620px;margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.chip{padding:10px 16px;background:var(--glass);border:1px solid var(--line);border-radius:12px;font-size:13px}
+.chip b{color:var(--gold)}
+section.block{margin-bottom:56px}
+h2{font-size:clamp(22px,3vw,32px);font-weight:700;margin-bottom:8px;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:14px;margin-bottom:20px;max-width:600px}
+.motors{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:8px}
+@media(max-width:600px){.motors{grid-template-columns:1fr}}
+.motor{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:20px}
+.motor h4{font-size:14px;font-weight:700;margin-bottom:8px}
+.motor p{font-size:13px;color:var(--muted)}
+.motor ul{margin-top:10px;list-style:none;font-size:13px;color:var(--muted)}
+.motor li{padding:3px 0 3px 14px;position:relative}
+.motor li::before{content:'→';position:absolute;left:0;color:var(--gold)}
+table{width:100%;border-collapse:collapse;font-size:13px;background:var(--glass);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;background:rgba(0,0,0,.15)}
+tr:last-child td{border-bottom:none}
+.who{color:var(--muted);width:120px}
+.q{color:#ff9a90}
+.a{color:var(--text)}
+.tl{display:flex;flex-direction:column;gap:10px}
+.tl-item{display:flex;gap:16px;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.tl-n{font-size:22px;font-weight:700;color:rgba(255,255,255,.25);min-width:44px}
+.tl-item h4{font-size:14px;font-weight:700;margin-bottom:3px}
+.tl-item p{font-size:13px;color:var(--muted)}
+
+/* ── SLIDE PROPOSTA ── */
+.slide-proposta{
+  margin:64px -32px;padding:56px 32px 64px;
+  background:linear-gradient(160deg,#4a0000 0%,#2a0000 100%);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  scroll-margin-top:60px;
+}
+.slide-inner{max-width:1100px;margin:0 auto}
+.slide-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.slide-title{font-size:clamp(40px,7vw,72px);font-weight:700;letter-spacing:-.03em;line-height:1;margin-bottom:8px}
+.slide-sub{font-size:15px;color:var(--muted);margin-bottom:32px;max-width:520px}
+.slide-body{display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:start}
+@media(max-width:900px){.slide-body{grid-template-columns:1fr}}
+.cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.cards-grid{grid-template-columns:1fr}}
+.svc{background:var(--card);color:var(--card-text);border-radius:14px;padding:18px 20px;min-height:200px;display:flex;flex-direction:column}
+.svc h3{font-size:15px;font-weight:700;margin-bottom:10px;line-height:1.25}
+.svc-role{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;color:var(--card-muted);margin-bottom:10px}
+.svc-role .ico{width:28px;height:28px;border-radius:50%;background:#e8e8e8;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.svc-desc{font-size:12px;color:var(--card-muted);margin-bottom:12px;line-height:1.5;flex:1}
+.svc-del{font-size:11px;color:var(--card-text)}
+.svc-del strong{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--card-muted);margin-bottom:6px}
+.svc-del li{margin-left:14px;margin-bottom:3px}
+.price-panel{background:rgba(0,0,0,.35);border:2px solid #2ecc71;border-radius:16px;padding:24px;text-align:center;position:sticky;top:80px}
+.price-panel .cash{font-size:11px;color:var(--muted);margin-bottom:12px}
+.price-panel h4{font-size:13px;font-weight:700;margin-bottom:16px;color:var(--text)}
+.price-panel .fee{font-size:32px;font-weight:700;color:#2ecc71;line-height:1.1}
+.price-panel .fee-lbl{font-size:11px;color:var(--muted);margin-top:4px;margin-bottom:12px}
+.price-panel .plus{font-size:18px;color:var(--muted);margin:8px 0}
+.price-panel .impl{font-size:15px;font-weight:600;color:var(--text)}
+.price-panel .impl-lbl{font-size:11px;color:var(--muted);margin-top:4px}
+.price-panel .note{font-size:10px;color:var(--muted);margin-top:16px;line-height:1.4}
+.cta{text-align:center;padding:32px;background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);margin-top:48px}
+.cta p{color:var(--muted);font-size:14px}
+footer{text-align:center;padding:32px;font-size:11px;color:var(--muted);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">V4 × CIEP Brasil</div>
+  <nav>
+    <a href="#contexto">Contexto</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#proposta">Proposta</a>
+  </nav>
+</header>
+
+<div class="wrap" id="contexto">
+  <p class="eyebrow">Board de Elevação · 27/05/2026</p>
+  <h1>Proposta de execução</h1>
+  <p class="lead">O board validou ABM + CRM + venda consultiva. Esta proposta responde às dúvidas de Eduardo e Vanessa e define time, entregáveis e investimento para a execução.</p>
+  <div class="chips">
+    <div class="chip"><b>R$ 1M/mês</b> meta adicional até mar/2027</div>
+    <div class="chip"><b>40%</b> ociosidade a converter</div>
+    <div class="chip"><b>Exposição + Decisão</b> foco 90 dias</div>
+    <div class="chip"><b>3 verticais</b> irrigação · mineração · limpeza</div>
+  </div>
+
+  <section class="block">
+    <h2>Os dois motores acordados</h2>
+    <p class="sub">Prioridade do board: destravar o que está mais perto do financeiro.</p>
+    <div class="motors">
+      <div class="motor">
+        <h4>Motor de decisão</h4>
+        <p>Funil travado por falta de relacionamento e CRM.</p>
+        <ul>
+          <li>CRM mínimo com pipeline e forecast</li>
+          <li>Cadências ABM por vertical e persona</li>
+          <li>Playbook de proposta e fechamento consultivo</li>
+          <li>Governança semanal marketing + comercial</li>
+        </ul>
+      </div>
+      <div class="motor">
+        <h4>Motor de exposição</h4>
+        <p>CIEP invisível fora da rede de indicações.</p>
+        <ul>
+          <li>LinkedIn híbrido (empresa + Eduardo)</li>
+          <li>Conteúdo técnico por vertical</li>
+          <li>Feiras com protocolo antes/durante/depois</li>
+          <li>SEO + indicações estruturadas da base</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="duvidas">
+    <h2>Dúvidas do board → como resolvemos</h2>
+    <p class="sub">Pontos levantados na reunião de 27/05.</p>
+    <table>
+      <thead><tr><th>Quem</th><th>Dúvida</th><th>Resposta</th></tr></thead>
+      <tbody>
+        <tr><td class="who">Vanessa</td><td class="q">CRM não funcionou antes — medo de repetir o fracasso.</td><td class="a">V4 configura o mínimo, treina o time e acompanha 30–60 dias até virar rotina. Governança + playbook, não só ferramenta.</td></tr>
+        <tr><td class="who">Eduardo</td><td class="q">Quem centraliza e alimenta o CRM?</td><td class="a">Eduardo como owner (como se colocou) + rituais semanais V4/CIEP. Conhecimento no sistema, não na cabeça.</td></tr>
+        <tr><td class="who">Eduardo & Vanessa</td><td class="q">Como nos diferenciamos de Schemco, Inject Poli e Fire?</td><td class="a">Verticais sem disputa direta + parceria industrial turnkey (molde → peça) + conteúdo por persona e comitê de compra.</td></tr>
+        <tr><td class="who">Eduardo</td><td class="q">LinkedIn da empresa ou perfil pessoal?</td><td class="a">Modelo híbrido: empresa = autoridade, Eduardo = relacionamento. ABM converte quem reage ao conteúdo.</td></tr>
+        <tr><td class="who">Eduardo</td><td class="q">Importação vs produção local — bloqueador financeiro.</td><td class="a">Conteúdo de TCO (custo total) para a persona bloqueadora, não só preço unitário.</td></tr>
+        <tr><td class="who">Grupo</td><td class="q">Forecast de R$ 300k parece conservador vs meta de R$ 1M/mês.</td><td class="a">Projeção inicial sem histórico interno. Recalibra em 30 dias com CRM vivo e taxas reais do funil.</td></tr>
+        <tr><td class="who">Eduardo</td><td class="q">Sucesso passado não garante o futuro — depende de pessoas.</td><td class="a">Profissionalizar com ABM, Sales-Led Growth e indicações da base (CAC menor que lead pago).</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="block">
+    <h2>Cronograma</h2>
+    <p class="sub">Sequência acordada no board.</p>
+    <div class="tl">
+      <div class="tl-item"><div class="tl-n">30d</div><div><h4>Base estrutural</h4><p>CRM ativo · oportunidades vivas cadastradas · TAL inicial · critérios A/B/C · treinamento</p></div></div>
+      <div class="tl-item"><div class="tl-n">60d</div><div><h4>Ativos e processo</h4><p>Kit por vertical · cadências ativas · protocolo de feiras · LinkedIn + landing pages</p></div></div>
+      <div class="tl-item"><div class="tl-n">90d</div><div><h4>Otimização</h4><p>Replanejamento com dados reais · forecast recalibrado · escala controlada do que funcionou</p></div></div>
+    </div>
+  </section>
+</div>
+
+<section class="slide-proposta" id="proposta">
+  <div class="slide-inner">
+    <h2 class="slide-title">PROPOSTA</h2>
+    <p class="slide-sub">Execução parcial — V4 estrutura a base comercial (CRM, conteúdo, social) e CIEP executa a rotina com Eduardo como owner.</p>
+    <div class="slide-body">
+      <div class="cards-grid">
+        <div class="svc">
+          <h3>Assessoria de Growth</h3>
+          <div class="svc-role"><span class="ico">👤</span> Gestor de Projetos · Compartilhado Pro</div>
+          <p class="svc-desc">Impulsiona o crescimento com estratégia de growth e gestão de projetos, focada em oportunidades e monitoramento contínuo.</p>
+          <div class="svc-del"><strong>Entregáveis incluídos</strong><ul>
+            <li>Atendimento diário via WhatsApp</li><li>Gestão de time e demandas</li><li>Reunião quinzenal</li><li>Planejamento por trimestre</li>
+          </ul></div>
+        </div>
+        <div class="svc">
+          <h3>Web Design / SEO</h3>
+          <div class="svc-role"><span class="ico">👤</span> Ambiente One Time · Landing Page</div>
+          <p class="svc-desc">Desenvolvimento de soluções para ambientes de engajamento da base de clientes.</p>
+          <div class="svc-del"><strong>Entregáveis incluídos</strong><ul>
+            <li>Criativos de Landing Page (1)</li><li>Copywriting (2)</li>
+          </ul></div>
+        </div>
+        <div class="svc">
+          <h3>Jornadas de Relacionamento com o Cliente</h3>
+          <div class="svc-role"><span class="ico">👤</span> CRM Marketing · Compartilhado</div>
+          <p class="svc-desc">Planejamento, configuração, implementação e otimização das réguas e disparos pontuais na ferramenta de CRM.</p>
+          <div class="svc-del"><strong>Entregáveis incluídos</strong><ul>
+            <li>Réguas/mês (1)</li><li>Disparos pontuais (3)</li>
+          </ul></div>
+        </div>
+        <div class="svc">
+          <h3>Social Boost</h3>
+          <div class="svc-role"><span class="ico">👤</span> Social Media · Compartilhado</div>
+          <p class="svc-desc">Criação de conteúdo para redes sociais — audiência e autoridade técnica.</p>
+          <div class="svc-del"><strong>Entregáveis incluídos</strong><ul>
+            <li>Postagens (4/mês)</li><li>Copywriter (4/mês)</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="price-panel">
+        <p class="cash">Com Cash back</p>
+        <h4>Resumo da Proposta</h4>
+        <div class="fee">R$ 6.153,35</div>
+        <div class="fee-lbl">Fee Mensal</div>
+        <div class="plus">+</div>
+        <div class="impl">R$ 4.287,00</div>
+        <div class="impl-lbl">Implementação Ferramentas</div>
+        <p class="note">O valor a ser pago mensalmente pelo cliente.<br/>Implementação é cobrança única (one time).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="cta">
+    <p><strong style="color:#fff">Próximo passo:</strong> validar proposta, definir owner interno (Eduardo no CRM) e iniciar base estrutural em 30 dias.</p>
+    <p style="margin-top:8px">Marcelo Figueiredo · Farmer V4</p>
+  </section>
+</div>
+
+<footer>CIEP Brasil · Proposta EXECUTAR · Maio/2026 · Confidencial</footer>
+</body>
+</html>
